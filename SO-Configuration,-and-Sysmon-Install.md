@@ -1,7 +1,9 @@
+## SO Configuration
 
 
 
-## Sysmom install:
+
+## Sysmon install:
 
 Download and extract the sysinternals suite [here](https://learn.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite)
 
